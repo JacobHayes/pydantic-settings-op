@@ -8,7 +8,7 @@ uv = "latest"
 [settings]
 experimental = true
 lockfile = true
-python.uv_venv_auto = true
+python.uv_venv_auto = "create|source"
 
 [[watch_files]]
 patterns = [".python-version", "pyproject.toml", "uv.lock"]
