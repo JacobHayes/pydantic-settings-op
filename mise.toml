@@ -18,6 +18,7 @@ run = "uv sync"
 description = "Run all pre-commit checks"
 quiet = true
 run = """
+mise lock --check
 ruff format
 ruff check --fix
 pyright
